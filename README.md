@@ -32,6 +32,8 @@ Want the full story, including the four ways the setup nearly fooled us? Read
 [the long version](docs/EXPLAINED.md). Want to know what was actually run and what crashed?
 [The run log](docs/RUN-LOG.md).
 
+**Project page:** [mohanvishe.vercel.app/projects/nl2sql-finetune-reliability](https://mohanvishe.vercel.app/projects/nl2sql-finetune-reliability) · more projects at [mohanvishe.vercel.app](https://mohanvishe.vercel.app)
+
 ---
 
 ## 1. The problem, in plain words
